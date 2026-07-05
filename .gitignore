@@ -1,0 +1,10 @@
+.agents/
+.codex/
+.gitdata/
+app/node_modules/
+app/dist/
+app/.npm-cache/
+app/artifacts/
+.DS_Store
+Thumbs.db
+*.log
